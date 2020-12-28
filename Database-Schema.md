@@ -1,1 +1,0 @@
-![](/Users/ariannajohnson/Desktop/authenticate-me/frontend/src/media/db-schema.png)
