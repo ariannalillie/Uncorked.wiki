@@ -6,8 +6,8 @@ Here is a list of features planned to be implemented for Uncorkd.
  * Users can sign up, sign in, log out
  * Users can use a demo login to try the site
 
-## Wines/Wineries Database:
- * wine and wineries API 
+## Search:
+ * User will be able to search for wineries by location
 
 ## Checkins and reviews:
  * users can checkin to wineries they have visited
