@@ -15,7 +15,8 @@ Here is a list of features planned to be implemented for Uncorkd.
  * users can rate and review wineries they have visited  
 
 ## Review Feed:
- * page displaying user reviews
+ * page displaying user reviews in chronological order
+ * user can views reviews for specific wines and wineries 
 
 ## User Profiles:
  * users can visit their own profile
