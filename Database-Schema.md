@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/ariannalillie/Uncorked/main/frontend/src/media/Screen%20Shot%202020-12-28%20at%2011.46.05%20AM.png)
